@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Floralía - Regalos Florales Artesanales</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <nav>
+            <div class="logo">
+                <span class="logo-icon">🌸</span>
+                Floralía
+            </div>
+            <ul class="nav-links">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#paquetes">Paquetes</a></li>
+                <li><a href="#ocasiones">Ocasiones</a></li>
+                <li><a href="#testimonios">Testimonios</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="inicio">
+        <div class="hero-content">
+            <div class="hero-text">
+                <div class="subtitle">Regalos con amor</div>
+                <h1>
+                    Detalles que <span class="highlight">enamoran</span> y perduran
+                </h1>
+                <p>
+                    Creamos experiencias únicas con arreglos florales artesanales, 
+                    osos de peluche premium, chocolates gourmet y cajas personalizadas 
+                    para cada ocasión especial.
+                </p>
+                <div class="cta-buttons">
+                    <button class="btn btn-primary" onclick="document.getElementById('paquetes').scrollIntoView({behavior: 'smooth'})">
+                        Ver Colección
+                    </button>
+                    <button class="btn btn-secondary" onclick="alert('Contáctanos: +51 999 888 777')">
+                        Contactar
+                    </button>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="image-wrapper">
+                    <img src="https://images.unsplash.com/photo-1563241527-3004b7be0ffd?w=800&q=80" alt="Arreglo floral con rosas">
+                </div>
+                <div class="floating-card card-1">
+                    <div class="card-icon">💐</div>
+                    <div class="card-text">Flores frescas</div>
+                </div>
+                <div class="floating-card card-2">
+                    <div class="card-icon">🎁</div>
+                    <div class="card-text">Envío gratis</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Packages Section -->
+    <section class="packages" id="paquetes">
+        <div class="section-header">
+            <div class="section-subtitle">Nuestra colección</div>
+            <h2>Paquetes Especiales</h2>
+            <p>Cada detalle cuidadosamente seleccionado para crear momentos inolvidables</p>
+        </div>
+        
+        <div class="packages-grid">
+            <!-- Package 1 -->
+            <div class="package-card">
+                <span class="package-badge">Bestseller</span>
+                <div class="package-image">
+                    <img src="https://images.unsplash.com/photo-1606800052052-a08af7148866?w=600&q=80" alt="Caja de rosas con oso de peluche">
+                </div>
+                <div class="package-content">
+                    <h3>Amor Eterno</h3>
+                    <div class="package-price">$129.99</div>
+                    <p class="package-description">
+                        El regalo perfecto para expresar tu amor más profundo
+                    </p>
+                    <ul>
+                        <li>24 rosas premium importadas</li>
+                        <li>Oso de peluche artesanal (30cm)</li>
+                        <li>Caja de chocolates Ferrero Rocher</li>
+                        <li>Tarjeta personalizada dorada</li>
+                        <li>Caja decorativa reutilizable</li>
+                    </ul>
+                    <button class="btn-package" onclick="alert('¡Gracias por tu interés! WhatsApp: +51 999 888 777')">
+                        Comprar Ahora
+                    </button>
+                </div>
+            </div>
+
+            <!-- Package 2 -->
+            <div class="package-card">
+                <span class="package-badge">Nuevo</span>
+                <div class="package-image">
+                    <img src="https://images.unsplash.com/photo-1522673607200-164d1b6ce486?w=600&q=80" alt="Arreglo floral con girasoles">
+                </div>
+                <div class="package-content">
+                    <h3>Jardín de Luz</h3>
+                    <div class="package-price">$99.99</div>
+                    <p class="package-description">
+                        Alegría y calidez en cada pétalo
+                    </p>
+                    <ul>
+                        <li>Arreglo de girasoles frescos</li>
+                        <li>Rosas y flores silvestres</li>
+                        <li>Jarrón de cerámica artesanal</li>
+                        <li>Chocolates artesanales premium</li>
+                        <li>Nota manuscrita personalizada</li>
+                    </ul>
+                    <button class="btn-package" onclick="alert('¡Gracias por tu interés! WhatsApp: +51 999 888 777')">
+                        Comprar Ahora
+                    </button>
+                </div>
+            </div>
+
+            <!-- Package 3 -->
+            <div class="package-card">
+                <div class="package-image">
+                    <img src="https://images.unsplash.com/photo-1518709594023-6eab9bab7b23?w=600&q=80" alt="Caja floral con chocolates">
+                </div>
+                <div class="package-content">
+                    <h3>Dulce Sorpresa</h3>
+                    <div class="package-price">$149.99</div>
+                    <p class="package-description">
+                        Combinación perfecta de belleza y sabor
+                    </p>
+                    <ul>
+                        <li>Caja hexagonal con rosas eternas</li>
+                        <li>Oso de peluche gigante (50cm)</li>
+                        <li>Set de chocolates gourmet Lindt</li>
+                        <li>Botella de vino espumante</li>
+                        <li>Globo metalizado personalizado</li>
+                    </ul>
+                    <button class="btn-package" onclick="alert('¡Gracias por tu interés! WhatsApp: +51 999 888 777')">
+                        Comprar Ahora
+                    </button>
+                </div>
+            </div>
+
+            <!-- Package 4 -->
+            <div class="package-card">
+                <span class="package-badge">Premium</span>
+                <div class="package-image">
+                    <img src="https://images.unsplash.com/photo-1561329024-f567e8a7f845?w=600&q=80" alt="Rosas en caja de lujo">
+                </div>
+                <div class="package-content">
+                    <h3>Elegancia Royal</h3>
+                    <div class="package-price">$199.99</div>
+                    <p class="package-description">
+                        Lujo y sofisticación en cada detalle
+                    </p>
+                    <ul>
+                        <li>50 rosas ecuatorianas premium</li>
+                        <li>Caja de madera lacada con logo</li>
+                        <li>Oso de peluche de diseñador</li>
+                        <li>Champagne Moët & Chandon</li>
+                        <li>Joyería personalizada incluida</li>
+                    </ul>
+                    <button class="btn-package" onclick="alert('¡Gracias por tu interés! WhatsApp: +51 999 888 777')">
+                        Comprar Ahora
+                    </button>
+                </div>
+            </div>
+
+            <!-- Package 5 -->
+            <div class="package-card">
+                <div class="package-image">
+                    <img src="https://images.unsplash.com/photo-1591886960571-74d43a9d4166?w=600&q=80" alt="Bouquet con lilies">
+                </div>
+                <div class="package-content">
+                    <h3>Primavera Eterna</h3>
+                    <div class="package-price">$119.99</div>
+                    <p class="package-description">
+                        Frescura y delicadeza en un solo regalo
+                    </p>
+                    <ul>
+                        <li>Bouquet mixto de lilies y rosas</li>
+                        <li>Oso de peluche aromático</li>
+                        <li>Macarons franceses artesanales</li>
+                        <li>Vela perfumada de soja</li>
+                        <li>Envoltura artesanal en tela</li>
+                    </ul>
+                    <button class="btn-package" onclick="alert('¡Gracias por tu interés! WhatsApp: +51 999 888 777')">
+                        Comprar Ahora
+                    </button>
+                </div>
+            </div>
+
+            <!-- Package 6 -->
+            <div class="package-card">
+                <div class="package-image">
+                    <img src="https://images.unsplash.com/photo-1609088443831-ee94e5e79317?w=600&q=80" alt="Rosas pastel en caja">
+                </div>
+                <div class="package-content">
+                    <h3>Dulce Amistad</h3>
+                    <div class="package-price">$89.99</div>
+                    <p class="package-description">
+                        Para celebrar esos vínculos especiales
+                    </p>
+                    <ul>
+                        <li>Rosas en tonos pastel (12 unidades)</li>
+                        <li>Mini oso de peluche decorativo</li>
+                        <li>Caja de cupcakes gourmet</li>
+                        <li>Tarjeta con mensaje especial</li>
+                        <li>Bolsa gift premium incluida</li>
+                    </ul>
+                    <button class="btn-package" onclick="alert('¡Gracias por tu interés! WhatsApp: +51 999 888 777')">
+                        Comprar Ahora
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Occasions Section -->
+    <section class="occasions" id="ocasiones">
+        <div class="occasions-container">
+            <div class="section-header">
+                <h2>Para Cada Momento Especial</h2>
+            </div>
+            
+            <div class="occasions-grid">
+                <div class="occasion-card">
+                    <div class="occasion-icon">💕</div>
+                    <h4>San Valentín</h4>
+                </div>
+                <div class="occasion-card">
+                    <div class="occasion-icon">🎂</div>
+                    <h4>Cumpleaños</h4>
+                </div>
+                <div class="occasion-card">
+                    <div class="occasion-icon">💍</div>
+                    <h4>Aniversarios</h4>
+                </div>
+                <div class="occasion-card">
+                    <div class="occasion-icon">👶</div>
+                    <h4>Baby Shower</h4>
+                </div>
+                <div class="occasion-card">
+                    <div class="occasion-icon">💐</div>
+                    <h4>Día de la Madre</h4>
+                </div>
+                <div class="occasion-card">
+                    <div class="occasion-icon">🎓</div>
+                    <h4>Graduaciones</h4>
+                </div>
+                <div class="occasion-card">
+                    <div class="occasion-icon">🎉</div>
+                    <h4>Celebraciones</h4>
+                </div>
+                <div class="occasion-card">
+                    <div class="occasion-icon">🌹</div>
+                    <h4>Sorpresas</h4>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials" id="testimonios">
+        <div class="section-header">
+            <h2>Historias de Amor</h2>
+        </div>
+        
+        <div class="testimonials-grid">
+            <div class="testimonial-card">
+                <div class="stars">★★★★★</div>
+                <p>
+                    "Pedí el paquete Amor Eterno para el cumpleaños de mi esposa y quedó 
+                    absolutamente enamorada. Las rosas eran hermosas y frescas, el oso de 
+                    peluche de una calidad excepcional. ¡Definitivamente volveré a comprar!"
+                </p>
+                <div class="author">
+                    <div class="author-image">👨</div>
+                    <div class="author-info">
+                        <div class="author-name">Carlos Mendoza</div>
+                        <div class="author-title">Cliente frecuente</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="testimonial-card">
+                <div class="stars">★★★★★</div>
+                <p>
+                    "La atención al detalle es increíble. Cada elemento del paquete estaba 
+                    perfectamente presentado. Mi mamá lloró de felicidad cuando recibió su 
+                    regalo del Día de la Madre. Gracias por hacer momentos tan especiales."
+                </p>
+                <div class="author">
+                    <div class="author-image">👩</div>
+                    <div class="author-info">
+                        <div class="author-name">María González</div>
+                        <div class="author-title">Lima, Perú</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="testimonial-card">
+                <div class="stars">★★★★★</div>
+                <p>
+                    "El paquete Elegancia Royal superó todas mis expectativas. Las rosas 
+                    ecuatorianas son las más hermosas que he visto. El servicio de entrega 
+                    fue puntual y profesional. ¡100% recomendado!"
+                </p>
+                <div class="author">
+                    <div class="author-image">👨</div>
+                    <div class="author-info">
+                        <div class="author-name">Roberto Silva</div>
+                        <div class="author-title">Empresario</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-main">
+                <div class="footer-about">
+                    <div class="footer-logo">
+                        <span>🌸</span>
+                        Floralía
+                    </div>
+                    <p>
+                        Creando momentos inolvidables a través de regalos florales 
+                        artesanales. Cada detalle diseñado con amor y dedicación para 
+                        hacer sonreír a las personas que más amas.
+                    </p>
+                    <div class="social-links">
+                        <a href="#" title="Facebook">📘</a>
+                        <a href="#" title="Instagram">📷</a>
+                        <a href="#" title="WhatsApp">💬</a>
+                        <a href="#" title="TikTok">🎵</a>
+                    </div>
+                </div>
+
+                <div class="footer-links">
+                    <h4>Comprar</h4>
+                    <ul>
+                        <li><a href="#paquetes">Todos los Paquetes</a></li>
+                        <li><a href="#ocasiones">Por Ocasión</a></li>
+                        <li><a href="#">Regalos Premium</a></li>
+                        <li><a href="#">Ofertas Especiales</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-links">
+                    <h4>Ayuda</h4>
+                    <ul>
+                        <li><a href="#">Preguntas Frecuentes</a></li>
+                        <li><a href="#">Envíos y Entregas</a></li>
+                        <li><a href="#">Política de Devolución</a></li>
+                        <li><a href="#">Contáctanos</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-links">
+                    <h4>Contacto</h4>
+                    <ul>
+                        <li>📱 +51 999 888 777</li>
+                        <li>📧 hola@floralia.pe</li>
+                        <li>📍 Lima, Perú</li>
+                        <li>🕐 Lun - Dom: 9am - 8pm</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>© 2024 Floralía. Todos los derechos reservados. Hecho con amor en Perú 🇵🇪</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
